@@ -1,0 +1,197 @@
+
+/* CYBERNAUTS - Website Styles */
+
+:root {
+  --background: #101d2e;
+  --surface: #20344a;
+  --accent: #70e0ce;
+  --text: #f5f9ff;
+  --muted: #c1cfdf;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: var(--background);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+/* Navigation */
+
+.site-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  padding: 20px 6%;
+  background: #18283c;
+}
+
+.logo {
+  color: var(--accent);
+  font-size: 1.3rem;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+nav {
+  display: flex;
+  gap: 24px;
+}
+
+nav a {
+  color: var(--text);
+  text-decoration: none;
+}
+
+/* Welcome section */
+
+.hero {
+  text-align: center;
+  padding: 85px 20px;
+  max-width: 850px;
+  margin: auto;
+}
+
+.hero-icon {
+  font-size: 4rem;
+}
+
+.eyebrow {
+  color: var(--accent);
+  font-weight: bold;
+  letter-spacing: 3px;
+}
+
+h1 {
+  font-size: clamp(2rem, 6vw, 3.5rem);
+  line-height: 1.2;
+  margin: 20px 0;
+}
+
+.hero p:not(.eyebrow) {
+  color: var(--muted);
+  max-width: 580px;
+  margin: 0 auto 30px;
+}
+
+.primary-button {
+  display: inline-block;
+  background: var(--accent);
+  color: #102437;
+  font-weight: bold;
+  padding: 14px 28px;
+  border-radius: 10px;
+  text-decoration: none;
+}
+
+.primary-button:hover {
+  background: #a7f4e8;
+}
+
+/* Detective case cards */
+
+.cases {
+  padding: 55px 6%;
+  text-align: center;
+}
+
+.section-description {
+  color: var(--muted);
+}
+
+.case-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  max-width: 1100px;
+  margin: 35px auto;
+}
+
+.case-card {
+  background: var(--surface);
+  border: 1px solid #3c536c;
+  border-radius: 16px;
+  padding: 30px 22px;
+  text-align: left;
+}
+
+.case-icon {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+}
+
+.case-number {
+  color: var(--accent);
+  font-size: 0.8rem;
+  font-weight: bold;
+}
+
+.case-card h3 {
+  margin-bottom: 10px;
+}
+
+.case-card p {
+  color: var(--muted);
+}
+
+.case-status {
+  display: inline-block;
+  margin-top: 15px;
+  color: var(--accent);
+  font-weight: bold;
+}
+
+/* About and footer */
+
+.about {
+  max-width: 800px;
+  margin: 30px auto 80px;
+  padding: 25px;
+  text-align: center;
+}
+
+.about p {
+  color: var(--muted);
+}
+
+footer {
+  background: #18283c;
+  text-align: center;
+  padding: 20px;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+a:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 4px;
+}
+
+/* Tablet and phone layout */
+
+@media (max-width: 750px) {
+  .case-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    padding: 55px 20px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
