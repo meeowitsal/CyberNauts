@@ -195,3 +195,368 @@ a:focus-visible {
     scroll-behavior: auto;
   }
 }
+
+
+/* Detective Case File */
+
+.case-file {
+  background: #20344a;
+  max-width: 800px;
+  margin: 60px auto;
+  padding: 40px;
+  border-radius: 16px;
+  border: 1px solid #3c536c;
+}
+
+/* Detective Training */
+
+.case-file h3 {
+  color: #70e0ce;
+  margin-top: 30px;
+}
+
+.case-file li {
+  margin-bottom: 15px;
+  line-height: 1.8;
+}
+
+.detective-tip {
+  background: #18283c;
+  border-left: 4px solid #70e0ce;
+  border-radius: 8px;
+  padding: 20px;
+  margin: 25px 0;
+}
+
+.detective-tip h3 {
+  margin-top: 0;
+}
+
+/* Detective Evidence Folders */
+
+.evidence {
+  background: #18283c;
+  border: 1px solid #3c536c;
+  border-radius: 10px;
+  padding: 20px;
+  margin: 15px 0;
+}
+
+.evidence summary {
+  color: #70e0ce;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.evidence:hover {
+  border-color: #70e0ce;
+}
+
+.evidence p {
+  margin-bottom: 0;
+}
+
+/* Solve the Case */
+
+.answer-options {
+  display: grid;
+  gap: 15px;
+  margin: 25px 0;
+}
+
+.answer-options button {
+  background: #18283c;
+  color: #f5f9ff;
+  border: 1px solid #3c536c;
+  border-radius: 10px;
+  padding: 20px;
+  font-size: 1rem;
+  line-height: 1.6;
+  text-align: left;
+  cursor: pointer;
+}
+
+.answer-options button:hover,
+.answer-options button:focus-visible {
+  border-color: #70e0ce;
+  background: #294359;
+}
+
+#case-feedback {
+  color: #70e0ce;
+  font-weight: bold;
+  line-height: 1.8;
+}
+
+/* SLAM Detective Training */
+
+.slam-training {
+  display: grid;
+  gap: 15px;
+  margin: 25px 0;
+}
+
+.slam-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  background: #18283c;
+  border: 1px solid #3c536c;
+  border-radius: 10px;
+  padding: 20px;
+}
+
+.slam-letter {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #70e0ce;
+  color: #101d2e;
+  width: 50px;
+  height: 50px;
+  border-radius: 8px;
+  font-size: 1.8rem;
+  font-weight: bold;
+  flex-shrink: 0;
+}
+
+.slam-card h3 {
+  margin-top: 0;
+  margin-bottom: 8px;
+}
+
+.slam-card li {
+  margin-bottom: 5px;
+}
+
+.slam-card > div {
+  min-width: 0;
+}
+
+/* Case 002 - Simulated Phishing Email */
+
+.mock-email {
+  background: #ffffff;
+  color: #24364a;
+  border-radius: 12px;
+  overflow: hidden;
+  margin: 25px 0 10px;
+  overflow-wrap: anywhere;
+}
+
+.email-header {
+  background: #edf1f5;
+  padding: 20px;
+  border-bottom: 1px solid #cbd5e1;
+}
+
+.email-header p {
+  margin: 5px 0;
+  font-size: 0.9rem;
+}
+
+.email-body {
+  padding: 25px;
+}
+
+.email-body h3 {
+  color: #24364a;
+  margin-top: 0;
+}
+
+.email-urgent {
+  color: #b83232;
+  font-weight: bold;
+}
+
+.fake-email-button {
+  display: inline-block;
+  background: #2461ac;
+  color: #ffffff;
+  padding: 12px 25px;
+  border-radius: 6px;
+  font-weight: bold;
+  text-align: center;
+}
+
+.fake-email-link {
+  color: #2461ac;
+  font-size: 0.85rem;
+  text-decoration: underline;
+}
+
+.email-attachment {
+  background: #edf1f5;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  padding: 12px;
+  margin-top: 20px;
+}
+
+.simulation-note {
+  font-size: 0.85rem;
+  color: #b6c8d9;
+  font-style: italic;
+}
+
+/* Case 002 - Interactive SLAM Evidence */
+
+.slam-evidence {
+  display: grid;
+  gap: 15px;
+  margin: 25px 0;
+}
+
+.slam-clue {
+  background: #20344a;
+  border: 1px solid #3c536c;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.slam-clue summary {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 20px;
+  cursor: pointer;
+  list-style: none;
+}
+
+.slam-clue summary::-webkit-details-marker {
+  display: none;
+}
+
+.slam-clue summary::after {
+  content: "›";
+  color: #70e0ce;
+  font-size: 1.8rem;
+  margin-left: auto;
+}
+
+.slam-clue[open] summary::after {
+  transform: rotate(90deg);
+}
+
+.slam-clue:hover,
+.slam-clue[open],
+.slam-clue.investigated {
+  border-color: #70e0ce;
+}
+
+.slam-clue summary:focus-visible {
+  outline: 2px solid #70e0ce;
+  outline-offset: -4px;
+}
+
+.clue-heading {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.clue-heading strong {
+  font-size: 1.1rem;
+  color: #f5f9ff;
+}
+
+.clue-status {
+  font-size: 0.85rem;
+  color: #b6c8d9;
+}
+
+.slam-clue.investigated .clue-status {
+  color: #70e0ce;
+}
+
+.clue-content {
+  padding: 20px;
+  border-top: 1px solid #3c536c;
+}
+
+.clue-content h4 {
+  color: #70e0ce;
+  margin-bottom: 10px;
+}
+
+.detective-finding {
+  background: #18283c;
+  border-left: 3px solid #70e0ce;
+  border-radius: 8px;
+  padding: 15px 20px;
+  margin-top: 20px;
+}
+
+.detective-finding h4 {
+  margin-top: 0;
+}
+
+/* Case 002 - Final Detective Challenge */
+
+.challenge-locked {
+  background: #18283c;
+  border: 1px dashed #3c536c;
+  border-radius: 10px;
+  padding: 20px;
+  margin: 20px 0;
+}
+
+.challenge-locked h3 {
+  color: #b6c8d9;
+  margin-top: 0;
+}
+
+#slam-feedback {
+  background: #18283c;
+  border-radius: 8px;
+  color: #70e0ce;
+  font-weight: bold;
+  line-height: 1.8;
+  padding: 20px;
+}
+
+#slam-feedback:empty {
+  display: none;
+}
+
+.restart-button {
+  background: transparent;
+  color: #b6c8d9;
+  border: 1px solid #3c536c;
+  border-radius: 8px;
+  padding: 12px 20px;
+  margin-top: 20px;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.restart-button:hover,
+.restart-button:focus-visible {
+  color: #70e0ce;
+  border-color: #70e0ce;
+}
+/* Case 002 - Mission Accomplished */
+
+.mission-success {
+  background: #18283c;
+  border: 2px solid #70e0ce;
+  border-radius: 12px;
+  padding: 30px;
+  margin: 20px 0;
+  text-align: center;
+}
+
+.mission-trophy {
+  display: block;
+  font-size: 3.5rem;
+  margin-bottom: 15px;
+}
+
+.mission-success h2 {
+  color: #70e0ce;
+  margin-top: 0;
+}
+
+[hidden] {
+  display: none !important;
+}
