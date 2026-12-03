@@ -560,3 +560,68 @@ a:focus-visible {
 [hidden] {
   display: none !important;
 }
+/* Case 003 - Privacy Mystery */
+
+/* Fictional Gaming Profile */
+
+.privacy-profile {
+  background: #ffffff;
+  color: #24364a;
+  border-radius: 12px;
+  overflow: hidden;
+  margin: 25px 0 10px;
+}
+
+.privacy-profile-header {
+  background: #edf1f5;
+  padding: 20px;
+  border-bottom: 1px solid #cbd5e1;
+}
+
+.privacy-profile-header p {
+  color: #24364a;
+  margin: 5px 0;
+}
+
+.privacy-visibility {
+  color: #a53636 !important;
+  font-weight: bold;
+  font-size: 0.9rem;
+}
+
+.privacy-profile-bio {
+  padding: 25px;
+}
+
+.privacy-profile-bio h3 {
+  color: #24364a;
+  margin-top: 0;
+}
+
+.privacy-profile-bio p {
+  color: #24364a;
+  line-height: 1.8;
+}
+
+/* Clue Findings */
+
+.evidence .detective-finding {
+  margin-top: 15px;
+}
+
+.evidence .detective-finding h4 {
+  color: #70e0ce;
+}
+
+/* Answer Feedback */
+
+#privacy-feedback {
+  color: #70e0ce;
+  font-weight: bold;
+  line-height: 1.8;
+  margin-top: 20px;
+}
+
+#privacy-feedback:empty {
+  display: none;
+}

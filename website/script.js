@@ -134,3 +134,28 @@ function restartInvestigation() {
     .scrollIntoView({ behavior: "auto" });
 
 }
+
+// Case 003 - Privacy Mystery Answer Feedback
+
+function checkPrivacyAnswer(isCorrect) {
+
+  const feedback = document.getElementById("privacy-feedback");
+
+  if (isCorrect) {
+
+    feedback.textContent =
+      "Case solved! Excellent detective work! " +
+      "Harper can still enjoy sharing her favorite " +
+      "games while keeping her personal information " +
+      "private. You helped her make a safer choice!";
+
+  } else {
+
+    feedback.textContent =
+      "Not quite, Detective! Remember what you " +
+      "discovered about Harper's personal information " +
+      "and who could see her profile. Try again!";
+
+  }
+
+}
