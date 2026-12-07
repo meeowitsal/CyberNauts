@@ -625,3 +625,31 @@ a:focus-visible {
 #privacy-feedback:empty {
   display: none;
 }
+
+/* Parent and Teacher Resources */
+
+.resource-guide {
+  background: #18283c;
+  border: 1px solid #3c536c;
+  border-radius: 10px;
+  padding: 20px;
+  margin: 20px 0;
+}
+
+.resource-guide h3,
+.resource-guide h4 {
+  color: #70e0ce;
+}
+
+.resource-guide h3 {
+  margin-top: 0;
+}
+
+.resource-guide li {
+  margin-bottom: 8px;
+  line-height: 1.7;
+}
+
+#parent-teacher-resources a {
+  color: #70e0ce;
+}
